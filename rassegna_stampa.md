@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 03/12/2026 alle 06:56 UTC_
+_Generata automaticamente il 04/12/2026 alle 14:39 UTC_
 
 ---
 
-### 1. Appeals court clears way for Fort Hood shooter’s execution by firing squad
-- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad)
+### 1. Five killed in explosives accident at Russian nuclear centre, officials say
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews, New York Times World, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
 
-### 2. US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate
-- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in)
+### 2. Venezuela's interior minister says 'let him come' as opposition leader González prepares to return from exile
+- **Fonti che ne parlano:** BBC World, Euronews, France24, The Guardian World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r)
 
-### 3. German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say
-- **Fonti che ne parlano:** BBC World, Politico Europe, The Guardian World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss)
+### 3. Bodies of Syrian officers killed in Saudi Arabia return to Damascus
+- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle), New York Times World
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss)
 
-### 4. Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96
-- **Fonti che ne parlano:** BBC World, Euronews, France24
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss)
-
-### 5. Achraf Hakimi wins African Player of the Year award for second consecutive year
-- **Fonti che ne parlano:** France24, The Guardian World
-- **Link:** [France24](https://www.france24.com/en/tv-shows/sports/20261203-achraf-hakimi-wins-african-player-of-the-year-award-for-second-consecutive-year)
-
-### 6. Watch: Moment drone strike hits near Kyiv Opera House
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss)
-
-### 7. Nvidia CEO considered hiring suspected Chinese spy for government relations role, US lawmaker says
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [France24](https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role)
-
-### 8. Iran war live: Houthi missile debris hits Riyadh office tower; four injured
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss)
-
-### 9. Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee
-- **Fonti che ne parlano:** BBC World, New York Times World
+### 4. Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), New York Times World
 - **Link:** [New York Times World](https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html)
 
-### 10. BBC launches independent review of its coverage of Israel and Palestine
-- **Fonti che ne parlano:** Al Jazeera, The Guardian World
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss)
+### 5. ANSA Newsroom | Ritorno a Nvidia, la parabola di Jensen Huang
+- **Fonti che ne parlano:** ANSA, The Guardian World
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/02/ansa-newsroom-ritorno-a-nvidia-la-parabola-di-jensen-huang_8692a8b1-9914-4299-acee-7a9bc9717301.html)
 
-### 11. US Supreme Court divided over bans on assault-style rifles used in many mass shootings
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss)
-
-### 12. Iran’s leaders vow to break US naval blockade as government braces for protests
-- **Fonti che ne parlano:** Al Jazeera, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests)
-
-### 13. As Rubio warns Ukraine war could spread, how could NATO be drawn in?
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss)
-
-### 14. Paraguay's ex-first lady charged with money laundering after Ueno bank collapse
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss)
-
-### 15. Eisenkot ally threatens bid to oust Netanyahu over Arab party support
-- **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [France24](https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support)
-
-### 16. Nvidia CEO Jensen Huang makes surprise appearance at Washington conference
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference)
-
-### 17. Confusion as hundreds feared dead in boat incident off Mauritania
+### 6. Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding
 - **Fonti che ne parlano:** BBC World, France24
-- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss)
 
-### 18. Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv)
+### 7. Venezuela: Crowds welcome Edmundo González home after two years in exile
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile)
 
-### 19. El Salvador puts over 500 suspected Barrio 18 gang members on trial
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/02/el-salvador-puts-over-500-suspected-barrio-18-gang-members-on-trial)
+### 8. Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss)
 
-### 20. Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-rdf)
+### 9. Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss)
 
-### 21. China recently conducted space-based weapons system test, Pentagon says
-- **Fonti che ne parlano:** BBC World, Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says)
-
-### 22. Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv Meta description
-- **Fonti che ne parlano:** Euronews
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description)
-
-### 23. Spanish Police Ask to Investigate Pedro Sánchez
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html)
-
-### 24. Hakeem Jeffries is already failing Democratic voters on Israel
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/opinions/2026/12/3/hakeem-jeffries-is-already-failing-democratic-voters-on-israel?traffic_source=rss)
-
-### 25. ‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)
-
-### 26. Nepal confirms thousands more deaths from August floods
+### 10. Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
 - **Fonti che ne parlano:** BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)
 
-### 27. Queensland to limit public service workers’ compensation claims for psychological injury under proposed laws
+### 11. Pressure mounts on CNews, France's version of Fox News
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/tv-shows/scoop/20261204-pressure-mounts-on-cnews-france-s-version-of-fox-news)
+
+### 12. 'L’arte come zona protetta da tutto e da tutti, una riserva'. Il punto di vista di Flavio Favelli
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/podcast/una_cura_per_arte/2026/12/04/larte-come-zona-protetta-da-tutto-e-da-tutti-una-riserva.-il-punto-di-vista_ac781eed-736b-4920-8007-e88946704357.html)
+
+### 13. Incidente al centro nucleare di Sarov, almeno 5 morti nello staff. L'Ue: 'Monitoriamo, in contatto con l'Aiea'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-al-centro-nucleare-di-sarov-almeno-5-morti-nello-staff.-lue-monitoriamo_82847e36-d60e-4565-af03-2e7f164ea46c.html)
+
+### 14. Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws)
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates)
 
-### 28. A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html)
-
-### 29. How much influence does China have over Southeast Asia's billionaires?
-- **Fonti che ne parlano:** DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-all-1573-rdf)
-
-### 30. Can Danish prison with Airbnb-style conjugal units offer blueprint for prison reform in England?
+### 15. Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/society/2026/dec/03/danish-prison-storstrom-blueprint-prison-reform-england)
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates)
+
+### 16. EU to hold call with Witkoff and Kushner on Ukraine peace talks
+- **Fonti che ne parlano:** Politico Europe
+- **Link:** [Politico Europe](https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+### 17. US-backed peacekeeping force to enter Gaza: What are the risks?
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss)
+
+### 18. Istat: 'a ottobre ancora in calo i consumi alimentari, -0,9% su settembre'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/economia/pmi/2026/12/04/istat-a-ottobre-ancora-in-calo-i-consumi-alimentari-09-su-settembre_8ead7e94-15f2-4f97-b90f-f5fa823ed5af.html)
+
+### 19. HIV/AIDS: Treatment has greatly improved, but ‘the burden is still on the person because of stigma’
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/hiv-aids-treatment-has-greatly-improved-but-the-burden-is-still-on-the-person-because-of-stigma)
+
+### 20. Crans-Montana, sì al memoriale con le foto delle vittime davanti al Constellation
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/04/crans-montana-si-al-memoriale-con-le-foto-delle-vittime-davanti-al-constellation_58b8c450-6dc6-491c-8ae2-24d023b0571a.html)
+
+### 21. Footage shows man pulling unconscious biker off tracks seconds before train
+- **Fonti che ne parlano:** Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/04/footage-shows-man-pulling-unconscious-biker-off-tracks-seconds-before-train)
+
+### 22. ‘We see you, we feel you’: Barbados honours enslaved men, women and children
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation)
+
+### 23. It’s the powerful body that runs LA – and black representation is at its lowest since 1963
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation)
+
+### 24. Censis: 'I giovani una generazione perduta, soli, in ansia e sempre meno. Crescono le diseguaglianze'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/economia/aziende/2026/12/04/censis-i-giovani-una-generazione-perduta-soli-in-ansia-e-sempre-meno.-crescono_ffa05209-c0d7-4097-adec-3526c457d3e8.html)
+
+### 25. ‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris)
+
+### 26. Garlasco, indagato il tenente colonnello del Ris dei Carabinieri Marino
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-tenente-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html)
+
+### 27. US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november)
+
+### 28. UK, France ambassadors summoned by Russia after ‘fake’ call: What we know
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss)
+
+### 29. Live: French envoy arrives at Russian foreign ministry amid 'fake' Macron-Burnham transcript row
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes)
+
+### 30. More infant remains recovered at former mother-and-babies home
+- **Fonti che ne parlano:** BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss)
