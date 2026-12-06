@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 05/12/2026 alle 15:28 UTC_
+_Generata automaticamente il 06/12/2026 alle 15:31 UTC_
 
 ---
 
-### 1. Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz
+### 1. Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, The Guardian World
-- **Link:** [France24](https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz)
+- **Link:** [France24](https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine)
 
-### 2. Trump picks Waltz as press secretary despite Signal chat scandal
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, France24, The Guardian World
-- **Link:** [France24](https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal)
+### 2. 🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews, France24
+- **Link:** [France24](https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan)
 
-### 3. Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say
-- **Fonti che ne parlano:** BBC World, Euronews, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html)
+### 3. Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms
+- **Fonti che ne parlano:** France24, New York Times World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline)
 
-### 4. Five killed and foreign hostages seized in militant attack on Pakistan mine
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
+### 4. Human remains found after shark attack on surfer in Australia
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf)
 
-### 5. Why has Trump granted a posthumous pardon to Billie Holiday?
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss)
+### 5. France's Le Pen to meet Meloni in Rome with eye on new European alliances
+- **Fonti che ne parlano:** Al Jazeera, France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances)
 
-### 6. Twenty-six killed in China after truck catches fire in expressway tunnel
+### 6. Middle East live: Israel kills head of Hamas military wing in Gaza strike
+- **Fonti che ne parlano:** Al Jazeera, France24
+- **Link:** [France24](https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike)
+
+### 7. Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians
+- **Fonti che ne parlano:** BBC World, France24
+- **Link:** [France24](https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians)
+
+### 8. Israel says it killed Hamas military chief in Gaza strike
+- **Fonti che ne parlano:** BBC World, Politico Europe
+- **Link:** [Politico Europe](https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+### 9. Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack
+- **Fonti che ne parlano:** BBC World, France24
+- **Link:** [France24](https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary)
+
+### 10. Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate
+- **Fonti che ne parlano:** Euronews, France24
+- **Link:** [Euronews](https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca)
+
+### 11. Israel says its forces killed head of Hamas' military wing in Gaza
+- **Fonti che ne parlano:** Euronews, New York Times World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza)
+
+### 12. Iran says 5 tankers 'struck by explosions' in Strait of Hormuz
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf)
+
+### 13. Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan
+- **Fonti che ne parlano:** Euronews, New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html)
+
+### 14. Twenty-six killed in China after truck catches fire in expressway tunnel
 - **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
 - **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel)
 
-### 7. Donald Trump's former security advisor John Bolton sentenced to six months in prison
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [France24](https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison)
-
-### 8. Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say
-- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html)
-
-### 9. Riots linked to Papua independence movement in Indonesia kill at least 64
-- **Fonti che ne parlano:** France24, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia)
-
-### 10. Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)
-
-### 11. Ex-Trump adviser John Bolton jailed for mishandling classified material
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss)
-
-### 12. US Supreme Court refuses to halt Nidal Hasan's firing squad execution
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf)
-
-### 13. Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week
-- **Fonti che ne parlano:** Euronews, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html)
-
-### 14. Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown
-- **Fonti che ne parlano:** Euronews, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela)
-
-### 15. France to halve number of tourist visas to Russians amid fears of foreign interference
-- **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference)
-
-### 16. Serie A: in campo Monza-Como 2-0 DIRETTA
+### 15. Meloni in platea per Le Pen, Salvini la introduce sul palco di Atreju
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-monza-como-in-campo-sabato-alle-15-diretta_ff40ae5d-e1ef-43bf-ab6e-cc125941a01a.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/06/lintervento-di-le-pen-ad-atreju-_e13ba98a-4678-496d-a465-a6d583ee4432.html)
 
-### 17. ‘Unified across the political spectrum’: protesters march in London to demand AI regulation
+### 16. Serie A: in campo Lazio-Atalanta 2-2 DIRETTA
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-lazio-atalanta-in-campo-domenica-alle-15-diretta_732f56ba-6c7f-40aa-b5cb-d4aa9e2f5dbe.html)
+
+### 17. New York police search for man who punched one-year-old at Brooklyn mall
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation)
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt)
 
-### 18. 'Difendiamo la sanità pubblica', migliaia in corteo a Roma
+### 18. Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html)
 
-### 19. Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html)
+### 19. Zelensky: 'Gli Usa non mi hanno invitato al G20, è un errore'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html)
 
-### 20. Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay
-- **Fonti che ne parlano:** BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss)
-
-### 21. Banished in a Genocide, With Food as One of the Last Links to Home
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html)
-
-### 22. Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov
-- **Fonti che ne parlano:** Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/russia-sergey-lavrov-never-accept-ukraine-nato-membership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
-
-### 23. UK spy chief urges leaders to ‘act now’ to contain risks posed by AI
+### 20. Mugabe’s Secret Genocide | True Crime Reports
 - **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss)
 
-### 24. Indagato per false informazioni ai pm l'ex comandante dei Ris, Luciano Garofano
+### 21. Media: 'Eisenkot annuncerà il nuovo governo oggi pomeriggio. Affida incarichi di governo ai ribelli di Bennett'
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/05/indagato-per-false-informazioni-ai-pm-lex-comandante-dei-ris-luciano-garofano_a762b0fd-8d2b-498b-b7db-8ce50d0e674a.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html)
 
-### 25. Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence
+### 22. La Monte Young, US minimalist composer and conceptual artist, dies aged 91
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies)
+
+### 23. Bozza condono, silenzio-assenso anche con vincoli paesaggistici
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html)
+
+### 24. Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins)
+
+### 25. Il capo della Cia: 'E' improbabile che Putin consideri un accordo di pace con Kiev prima della primavera'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/06/cremlino-in-europa-arriveranno-leader-saggi-e-avremo-migliori-relazioni_8f4c9e00-600a-4976-ac5f-9e9a83a08f37.html)
+
+### 26. Fighting flares in battle for control of Somalia’s southern city of Baidoa
 - **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss)
 
-### 26. Sbarco di 40 migranti a Lampedusa, un uomo muore in ospedale
+### 27. Marine Le Pen calls for AI labelling rules, which the EU already has
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/marine-le-pen-calls-for-ai-labelling-rules-which-the-eu-already-has)
+
+### 28. Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu)
+
+### 29. Garlasco, il pm: 'Verifiche su istigatori o beneficiari del silenzio di Marino'
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sbarco-di-40-migranti-a-lampedusa-un-uomo-muore-in-ospedale_b9ef7a7c-1b51-44e3-9ed3-1e003b76429c.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/06/garlasco-il-pm-verifiche-su-istigatori-o-beneficiari-del-silenzio-di-marino_57ad0dbf-9c39-4f22-b516-6ba64cb7d637.html)
 
-### 27. Armenia's draft equality law leaves queer citizens skeptical
-- **Fonti che ne parlano:** DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf)
-
-### 28. Ue: 'Attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra'
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html)
-
-### 29. Ponte dell'8 dicembre da record. L'Italia vola, prenotazioni +4,4% rispetto al 2025
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/05/ponte-dell8-dicembre-da-record.-litalia-vola-prenotazioni-44-rispetto-al-2025_b8920216-9f85-43d5-82b7-75cb38810df3.html)
-
-### 30. How are ships getting through Bab al-Mandeb despite Houthi threat?
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss)
+### 30. First big rally for centre-left candidate Glucksmann in Paris
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris)
