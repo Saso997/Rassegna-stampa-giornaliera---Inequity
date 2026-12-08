@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 07/12/2026 alle 19:01 UTC_
+_Generata automaticamente il 08/12/2026 alle 18:03 UTC_
 
 ---
 
-### 1. Government declares Nigeria Ebola-free after 42 days without infection
-- **Fonti che ne parlano:** Al Jazeera, BBC World, DW (Deutsche Welle)
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss)
+### 1. Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened
+- **Fonti che ne parlano:** BBC World, France24, New York Times World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates)
 
-### 2. Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM
-- **Fonti che ne parlano:** Al Jazeera, Euronews, New York Times World
-- **Link:** [Euronews](https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government)
+### 2. Ocasio-Cortez: 'Intendo correre per il Senato Usa nel 2028'
+- **Fonti che ne parlano:** ANSA, BBC World, France24
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html)
 
-### 3. History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In
-- **Fonti che ne parlano:** Al Jazeera, France24, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html)
+### 3. Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese)
 
-### 4. Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says
+### 4. Israelis react as Eisenkot forms new government to replace Netanyahu
+- **Fonti che ne parlano:** BBC World, Euronews, New York Times World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu)
+
+### 5. Moment AfD's Siegmund is elected and sworn in as German state premier
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, New York Times World
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier)
+
+### 6. Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)
 
-### 5. Belgian woman who killed her husband escapes prison by swapping clothes with daughter
-- **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter)
-
-### 6. Elon Musk's Tesla and SpaceX call off talks over mega-merger
-- **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss)
-
-### 7. China condemns killing of immigrant chef Liang Jie Cai in New York
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf)
-
-### 8. 5 Things to Know About Gadi Eisenkot
-- **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html)
-
-### 9. The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud
-- **Fonti che ne parlano:** BBC World, France24
-- **Link:** [France24](https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud)
-
-### 10. Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
+### 7. Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China
 - **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)
 
-### 11. ‘Senseless violence’: outrage builds after death of chef beaten in New York subway
-- **Fonti che ne parlano:** Euronews, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas)
+### 8. Lawyer says there’s no evidence New York chef’s subway killing was a hate crime
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence)
 
-### 12. 🔴French media tycoon Bolloré slapped in courthouse as Togo bribery trial opens
+### 9. Woman Escapes Prison by Swapping Clothes With Her Teen Daughter
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html)
+
+### 10. Syrians brave winter cold to celebrate two years since Assad's fall
 - **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [France24](https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections)
+- **Link:** [France24](https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall)
 
-### 13. Malaysia begins repatriating Myanmar migrants aboard naval vessels
+### 11. Two years after Assad's fall: Inside Syria's political transition
+- **Fonti che ne parlano:** BBC World, France24
+- **Link:** [France24](https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition)
+
+### 12. Gaza war: Could a new Israeli government improve Palestinians' lives?
+- **Fonti che ne parlano:** France24, New York Times World
+- **Link:** [France24](https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives)
+
+### 13. Zelensky urges pressure on Russia after Trump threatens funding cut
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [France24](https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut)
+
+### 14. 🔴 Germany’s Siegmund elected first far-right premier in eastern state since WWII
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state)
+
+### 15. Nasa publishes first images of the Universe from new space telescope
+- **Fonti che ne parlano:** BBC World, France24
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)
+
+### 16. Australian Arrested on Suspicion of Collecting Information for China
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html)
+
+### 17. Germany: Hundreds rally against prospect of first AfD-led state government
 - **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels)
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government)
 
-### 14. Gloom deepens in German car industry as orders slump
-- **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week)
-
-### 15. Germany's 'White Tiger' online predator sentenced to over nine years
+### 18. What do Australian teenagers think of the social media ban one year on?
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss)
 
-### 16. Gadi Eisenkot: A former IDF general and Israel's next prime minister
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)
-
-### 17. Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html)
-
-### 18. De Cos pledges to prioritize AI at the ECB
-- **Fonti che ne parlano:** Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/de-cos-pledges-to-make-ai-a-priority-at-the-ecb/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
-
-### 19. Galliani indagato per fatture false, terremoto sul voto in Figc
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/2026/12/07/trasferimento-di-caprari-adriano-galliani-indagato-per-false-fatture_47a71dce-4f07-4529-a550-abe916338cdf.html)
-
-### 20. Sotto l'albero torna Harry Potter, la serie che riaccende la magia
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/07/sotto-lalbero-torna-harry-potter-la-serie-che-riaccende-la-magia_b4493c9c-b3fe-4e36-8977-c886a762744d.html)
-
-### 21. Serie A: in campo Venezia-Sassuolo 1-1 DIRETTA
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/07/serie-a-in-campo-venezia-sassuolo-0-0-diretta_0cd6f9cc-f1e8-4acf-85cb-8ef806b705a5.html)
-
-### 22. La Scala inaugura con Verdi e l'Otello, inizia l'era Chung
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/la-scala-inaugura-con-verdi-e-lotello-inizia-lera-chung_d53a99ce-cbde-4cd4-889a-824ac2e67723.html)
-
-### 23. What’s the endgame for Manchester City and the Premier League?
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/7/whats-the-endgame-for-manchester-city-and-the-premier-league?traffic_source=rss)
-
-### 24. Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found
+### 19. Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks)
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest)
 
-### 25. Accenture fires Americas CEO over undisclosed employee relationship
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss)
-
-### 26. Enrico Mentana ha deciso: 'Vado a Tv8'
+### 20. È morto Frank Miller, il disegnatore che rivoluzionò Batman e Daredevil
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/e-morto-a-69-anni-frank-miller-disegnatore-usa-che-rivoluziono-batman-e-daredevil_691353e0-b9db-460e-93a4-f91f9573fa21.html)
 
-### 27. EU says it’s ready for Ukraine peace talks, next move must come from Russia
-- **Fonti che ne parlano:** Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/eu-ready-for-ukraine-peace-talks-next-move-must-come-from-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+### 21. Tre persone incriminate negli Usa per aver dirottato tecnologia Nvidia in Cina
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/08/tre-persone-incriminate-negli-usa-per-aver-dirottato-tecnologia-nvidia_ecc55890-e8ca-4ffa-bdfd-a4058c07da55.html)
 
-### 28. UN increases 2027 aid appeal citing Ebola and El Nino
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss)
-
-### 29. Supreme court weighs whether parents can sue Washington state over runaway trans youth – US politics live
+### 22. BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates)
+- **Link:** [The Guardian World](https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk)
 
-### 30. UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened
+### 23. Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates)
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel)
+
+### 24. Eisenkot: 'L'accordo con gli ultraortodossi porterà a una legge che rafforza l'Idf'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/08/eisenkot-laccordo-con-gli-ultraortodossi-portera-a-una-legge-che-rafforza_130121c1-ec27-4d30-a078-62756368cf86.html)
+
+### 25. Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users)
+
+### 26. Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates)
+
+### 27. World on borrowed time with AI safety, Microsoft warns
+- **Fonti che ne parlano:** BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
+
+### 28. Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates)
+
+### 29. Two arrested for suspected neglect after four-year-old boy’s body found in Guildford pond
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/08/two-arrested-suspected-neglect-four-year-old-boy-body-found-guildford-pond)
+
+### 30. Thousands of people using online networks to organise sexual crimes, UK operation finds
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds)
