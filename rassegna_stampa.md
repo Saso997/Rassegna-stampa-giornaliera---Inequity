@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 08/12/2026 alle 18:03 UTC_
+_Generata automaticamente il 09/12/2026 alle 20:34 UTC_
 
 ---
 
-### 1. Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened
-- **Fonti che ne parlano:** BBC World, France24, New York Times World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates)
+### 1. Houthi strike on Saudi Arabia's Kingdom Tower causes damage and injures 13
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, France24, The Guardian World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13)
 
-### 2. Ocasio-Cortez: 'Intendo correre per il Senato Usa nel 2028'
-- **Fonti che ne parlano:** ANSA, BBC World, France24
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html)
+### 2. Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)
 
-### 3. Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese
+### 3. UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor
+- **Fonti che ne parlano:** Euronews, France24, New York Times World
+- **Link:** [France24](https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity)
+
+### 4. Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?
+- **Fonti che ne parlano:** France24, Politico Europe, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt)
+
+### 5. Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), The Guardian World
 - **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese)
 
-### 4. Israelis react as Eisenkot forms new government to replace Netanyahu
-- **Fonti che ne parlano:** BBC World, Euronews, New York Times World
-- **Link:** [Euronews](https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu)
+### 6. House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live
+- **Fonti che ne parlano:** Al Jazeera, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates)
 
-### 5. Moment AfD's Siegmund is elected and sworn in as German state premier
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, New York Times World
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier)
+### 7. Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu
+- **Fonti che ne parlano:** New York Times World, The Guardian World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html)
 
-### 6. Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)
+### 8. Fed votes to raise interest rates for second time this year in bid to curb inflation
+- **Fonti che ne parlano:** Al Jazeera, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation)
 
-### 7. Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China
+### 9. Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say
+- **Fonti che ne parlano:** ANSA, New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html)
+
+### 10. The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.
+- **Fonti che ne parlano:** Al Jazeera, New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html)
+
+### 11. Russian Court Sentences American to 10½ Years in Prison on Drug Charge
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html)
+
+### 12. Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates)
+
+### 13. Taliban-run Afghanistan claims strikes on Pakistan after deadly attack on mining project
+- **Fonti che ne parlano:** Euronews, New York Times World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/09/taliban-run-afghanistan-claims-strikes-on-pakistan-after-deadly-attack-on-mining-project)
+
+### 14. Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
 - **Fonti che ne parlano:** BBC World, New York Times World
 - **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)
 
-### 8. Lawyer says there’s no evidence New York chef’s subway killing was a hate crime
-- **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence)
-
-### 9. Woman Escapes Prison by Swapping Clothes With Her Teen Daughter
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html)
-
-### 10. Syrians brave winter cold to celebrate two years since Assad's fall
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [France24](https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall)
-
-### 11. Two years after Assad's fall: Inside Syria's political transition
+### 15. Anthropic tries to block Claude AI from being used to crack security systems
 - **Fonti che ne parlano:** BBC World, France24
-- **Link:** [France24](https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)
 
-### 12. Gaza war: Could a new Israeli government improve Palestinians' lives?
-- **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [France24](https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives)
-
-### 13. Zelensky urges pressure on Russia after Trump threatens funding cut
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut)
-
-### 14. 🔴 Germany’s Siegmund elected first far-right premier in eastern state since WWII
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state)
-
-### 15. Nasa publishes first images of the Universe from new space telescope
-- **Fonti che ne parlano:** BBC World, France24
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)
-
-### 16. Australian Arrested on Suspicion of Collecting Information for China
-- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html)
-
-### 17. Germany: Hundreds rally against prospect of first AfD-led state government
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government)
-
-### 18. What do Australian teenagers think of the social media ban one year on?
+### 16. Iran shuts down public facilities over fuel shortages, flu outbreak
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf)
 
-### 19. Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest)
+### 17. Kenya court declares $2.5bn US health deal unconstitutional
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss)
 
-### 20. È morto Frank Miller, il disegnatore che rivoluzionò Batman e Daredevil
+### 18. AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html)
+
+### 19. Moment AfD's Siegmund is elected and sworn in as German state premier
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier)
+
+### 20. Warsh respinge il pressing di Trump, la Fed rialza all'unanimità i tassi
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/e-morto-a-69-anni-frank-miller-disegnatore-usa-che-rivoluziono-batman-e-daredevil_691353e0-b9db-460e-93a4-f91f9573fa21.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-respinge-il-pressing-di-trump-la-fed-rialza-allunanimita-i-tassi_45b630df-d655-4ee5-840a-aca82da4e6b3.html)
 
-### 21. Tre persone incriminate negli Usa per aver dirottato tecnologia Nvidia in Cina
+### 21. Trattativa a oltranza sul condono, il governo prende tempo
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/08/tre-persone-incriminate-negli-usa-per-aver-dirottato-tecnologia-nvidia_ecc55890-e8ca-4ffa-bdfd-a4058c07da55.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/09/trattativa-a-oltranza-sul-condono-il-governo-prende-tempo-_ade02969-16f2-47c6-bce1-02b05c884626.html)
 
-### 22. BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk)
-
-### 23. Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel)
-
-### 24. Eisenkot: 'L'accordo con gli ultraortodossi porterà a una legge che rafforza l'Idf'
+### 22. Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/08/eisenkot-laccordo-con-gli-ultraortodossi-portera-a-una-legge-che-rafforza_130121c1-ec27-4d30-a078-62756368cf86.html)
+- **Link:** [ANSA](https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_bad8ad0d-4770-4165-a028-caa6df344ec8.html)
 
-### 25. Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users)
+### 23. Champions League: Dortmund-Inter in campo DIRETTA e FOTO
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/champions-league-dortmund-inter-in-campo-diretta-e-foto_7acb1e56-bcae-41a1-ac72-707bf151bc29.html)
 
-### 26. Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates)
+### 24. Marine Le Pen has ‘given up’ on speaking English
+- **Fonti che ne parlano:** Politico Europe
+- **Link:** [Politico Europe](https://www.politico.eu/article/marine-le-pen-has-given-up-on-speaking-english/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
-### 27. World on borrowed time with AI safety, Microsoft warns
-- **Fonti che ne parlano:** BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
+### 25. China 'serious concern' at report CIA sharing AI intel with US firms
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms)
 
-### 28. Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates)
+### 26. Cyberattack Takes Australia’s Biggest Supermarket Offline
+- **Fonti che ne parlano:** New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html)
 
-### 29. Two arrested for suspected neglect after four-year-old boy’s body found in Guildford pond
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/08/two-arrested-suspected-neglect-four-year-old-boy-body-found-guildford-pond)
+### 27. Nipah virus outbreak kills five people in southern India
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss)
 
-### 30. Thousands of people using online networks to organise sexual crimes, UK operation finds
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds)
+### 28. 🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror)
+
+### 29. Germania, Weidel attacca l'Ue: 'Ora si fa sul serio, basta pagare per Roma e Parigi'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_30518b06-8a07-4653-8a44-8c680185e0d9.html)
+
+### 30. Ragazzo di 16 anni ucciso a coltellate nel parco a Milano
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/09/16enne-ucciso-a-coltellate-nel-parco-a-milano_3e3f35f0-6a81-4840-a70c-7f3474570e2f.html)
