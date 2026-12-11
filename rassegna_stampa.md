@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 10/12/2026 alle 22:22 UTC_
+_Generata automaticamente il 11/12/2026 alle 23:14 UTC_
 
 ---
 
-### 1. World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live
-- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle), Euronews, France24, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates)
+### 1. One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center
+- **Fonti che ne parlano:** Al Jazeera, France24, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center)
 
-### 2. Colombian president says his helicopter was targeted in drone attack that killed woman
-- **Fonti che ne parlano:** BBC World, Euronews, New York Times World, The Guardian World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss)
+### 2. Two dead, including suspected gunman, in Milwaukee mosque shooting
+- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle), Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting)
 
-### 3. Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
-- **Fonti che ne parlano:** Al Jazeera, New York Times World, The Guardian World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html)
+### 3. Ukrainian general among those killed in car blast in Kyiv
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, Politico Europe
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf)
 
-### 4. Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened
-- **Fonti che ne parlano:** Euronews, France24, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates)
+### 4. Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted
+- **Fonti che ne parlano:** BBC World, Euronews, The Guardian World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu)
 
-### 5. Russian Court Sentences American to 10½ Years in Prison on Drug Charge
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html)
+### 5. Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
 
-### 6. Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize
-- **Fonti che ne parlano:** Al Jazeera, Euronews
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss)
+### 6. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
 
-### 7. Svolta in Israele, nasce il fragile governo di Eisenkot
-- **Fonti che ne parlano:** ANSA, Al Jazeera
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html)
+### 7. Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace)
 
-### 8. US ends temporary legal status for Lebanon despite ongoing Israeli invasion
-- **Fonti che ne parlano:** Al Jazeera, The Guardian World
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss)
+### 8. What to know about the new US ban on popular hemp products
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss)
 
-### 9. Gadi Eisenkot: A former IDF general and Israel's new prime minister
-- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)
+### 9. Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection
+- **Fonti che ne parlano:** New York Times World, The Guardian World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html)
 
-### 10. Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed
+### 10. Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide
+- **Fonti che ne parlano:** Al Jazeera, New York Times World
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss)
+
+### 11. L'Ue alza le accise minime sul tabacco, stretta sullo svapo
+- **Fonti che ne parlano:** ANSA, DW (Deutsche Welle)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/11/lue-alza-le-accise-minime-sul-tabacco-stretta-sullo-svapo_ae50f665-386e-40ab-b9da-e96d7693f7b3.html)
+
+### 12. Can Gadi Eisenkot deliver political change in Israel?
+- **Fonti che ne parlano:** Al Jazeera, New York Times World
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss)
+
+### 13. US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'
+- **Fonti che ne parlano:** Al Jazeera, France24
+- **Link:** [France24](https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects)
+
+### 14. Punch, the internet-famous monkey, dies aged one at Japanese zoo
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss)
+
+### 15. Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power
+- **Fonti che ne parlano:** Euronews, New York Times World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power)
+
+### 16. Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
+
+### 17. Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened
+- **Fonti che ne parlano:** France24, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates)
+
+### 18. 'We can breathe': Israelis celebrate in Tel Aviv as Eisenkot sworn in as prime minister
+- **Fonti che ne parlano:** Euronews, France24
+- **Link:** [Euronews](https://www.euronews.com/2026/12/11/we-can-breathe-israelis-celebrate-in-tel-aviv-as-eisenkot-sworn-in-as-prime-minister)
+
+### 19. Uzbekistan’s Javokhir Sindarov dethrones Gukesh as world chess champion
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/11/uzbekistans-javokhir-sindarov-dethrones-gukesh-as-world-chess-champion)
+
+### 20. Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html)
+
+### 21. Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed
 - **Fonti che ne parlano:** BBC World, The Guardian World
 - **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed)
 
-### 11. Canada has been quietly building its first ever foreign spy service, Carney says
+### 22. Canada has been quietly building its first ever foreign spy service, Carney says
 - **Fonti che ne parlano:** BBC World, New York Times World
 - **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss)
 
-### 12. UK bans visas for Eritrean nationals over refused migrant returns
-- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf)
-
-### 13. Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss)
-
-### 14. Jewish voices sound alarm as far-right AfD takes power in German state
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf)
-
-### 15. Bodies fed to crocodiles by Ecuadorean drug gang, say officials
-- **Fonti che ne parlano:** BBC World, Euronews
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss)
-
-### 16. Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews)
-
-### 17. Taliban-run Afghanistan claims strikes on Pakistan after deadly attack on mining project
-- **Fonti che ne parlano:** Euronews, New York Times World
-- **Link:** [Euronews](https://www.euronews.com/2026/12/09/taliban-run-afghanistan-claims-strikes-on-pakistan-after-deadly-attack-on-mining-project)
-
-### 18. More than a dozen House Republicans sink key procedural vote on defense policy bill – US politics live
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates)
-
-### 19. Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government)
-
-### 20. Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister)
-
-### 21. US stocks tumble amid fears over AI overspending and higher interest rates
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise)
-
-### 22. Here are some of the challenges Eisenkot’s minority government will face.
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face)
-
-### 23. Europa League, Milan batte Sunderland 3-0 CRONACA e FOTO
+### 23. Sanremo: in gara Annalisa, Emma, Loredana Bertè e ⁠Achille Lauro TUTTI I CANTANTI
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/10/europa-league-milan-batte-sunderland-3-0-cronaca-e-foto_5638814f-f28b-4aeb-a0c6-49ded621417b.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/musica/2026/12/11/sanremo-in-gara-annalisa-emma-loredana-berte-e-achille-lauro-tutti-i-big_95acc344-dcb0-449c-855a-9414631282f3.html)
 
-### 24. Von der Leyen, Costa to meet China’s Xi Jinping Sunday
-- **Fonti che ne parlano:** Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/von-der-leyen-to-meet-chinas-xi-jinping-sunday/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
-
-### 25. Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
-- **Fonti che ne parlano:** BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
-
-### 26. Here’s the latest.
+### 24. Carrier Snails Actively Choose What to Collect, a New Study Suggests
 - **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest)
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html)
 
-### 27. Sudan RSF chief says three and a half year war isn't his fault
-- **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault)
+### 25. Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates)
 
-### 28. Israel's economy poised for post-Netanyahu era
-- **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era)
+### 26. Milwaukee Islamic center shooting latest updates: one person killed and shooter also dead after ‘targeted attack on the Muslim community’, police chief says
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates)
 
-### 29. Metsola coy on running for European Commission presidency
-- **Fonti che ne parlano:** Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/roberta-metsola-does-not-rule-out-running-for-european-commission-presidency/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+### 27. Maryland declares state of emergency as cyber-attacks affect government websites across US
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore)
 
-### 30. Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government
+### 28. How the U.S. Economic War Broke Iran’s Once-Praised Health System
 - **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html)
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html)
+
+### 29. Vertice con Meloni per accelerare sulla manovra, stop al bollo per i Suv
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html)
+
+### 30. Il Frosinone dà spettacolo, passa a Udine e insidia le grandi
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-il-frosinone-espugna-il-friuli-e-batte-3-2-ludinese-decide-monterisi-al-904-cronaca_3727f9f6-7555-4b89-93ec-d011ef56fa69.html)
