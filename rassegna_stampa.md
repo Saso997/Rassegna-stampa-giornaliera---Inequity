@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 11/12/2026 alle 23:14 UTC_
+_Generata automaticamente il 12/12/2026 alle 21:57 UTC_
 
 ---
 
-### 1. One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center
-- **Fonti che ne parlano:** Al Jazeera, France24, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center)
+### 1. Belgian prime minister resigns after failure to agree cost-cutting budget
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, New York Times World, Politico Europe, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget)
 
-### 2. Two dead, including suspected gunman, in Milwaukee mosque shooting
-- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting)
+### 2. Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, New York Times World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates)
 
-### 3. Ukrainian general among those killed in car blast in Kyiv
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, Politico Europe
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf)
+### 3. Gaza doctors save baby delivered from mother killed in Israeli air strike
+- **Fonti che ne parlano:** BBC World, France24, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
 
-### 4. Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted
-- **Fonti che ne parlano:** BBC World, Euronews, The Guardian World
-- **Link:** [Euronews](https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu)
+### 4. Ex-Catalan president renews independence call after returning to Spain from exile
+- **Fonti che ne parlano:** BBC World, France24, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)
 
-### 5. Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
+### 5. Video shows smoke and damaged homes after huge blast at Serbian explosives factory
+- **Fonti che ne parlano:** BBC World, Euronews, Politico Europe
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory)
+
+### 6. Ethel Caterham, world's oldest person, dies at 117
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf)
+
+### 7. The Return of the Catalan Separatist
+- **Fonti che ne parlano:** France24, New York Times World
+- **Link:** [France24](https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist)
+
+### 8. Trump signs spending bill, averting last-minute government shutdown
 - **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss)
 
-### 6. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+### 9. Deadly Serbian arms factory blast hits a country with no government
+- **Fonti che ne parlano:** New York Times World, Politico Europe
+- **Link:** [Politico Europe](https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
-### 7. Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace)
-
-### 8. What to know about the new US ban on popular hemp products
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss)
-
-### 9. Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection
-- **Fonti che ne parlano:** New York Times World, The Guardian World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html)
-
-### 10. Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide
-- **Fonti che ne parlano:** Al Jazeera, New York Times World
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss)
-
-### 11. L'Ue alza le accise minime sul tabacco, stretta sullo svapo
-- **Fonti che ne parlano:** ANSA, DW (Deutsche Welle)
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/11/lue-alza-le-accise-minime-sul-tabacco-stretta-sullo-svapo_ae50f665-386e-40ab-b9da-e96d7693f7b3.html)
-
-### 12. Can Gadi Eisenkot deliver political change in Israel?
-- **Fonti che ne parlano:** Al Jazeera, New York Times World
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss)
-
-### 13. US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [France24](https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects)
-
-### 14. Punch, the internet-famous monkey, dies aged one at Japanese zoo
+### 10. Punch, the internet-famous monkey, dies aged one at Japanese zoo
 - **Fonti che ne parlano:** Al Jazeera, BBC World
 - **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss)
 
-### 15. Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power
+### 11. Mass protests in Rome and Berlin over Italy's government and Germany's far right
 - **Fonti che ne parlano:** Euronews, New York Times World
-- **Link:** [Euronews](https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power)
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right)
 
-### 16. Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
-
-### 17. Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened
-- **Fonti che ne parlano:** France24, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates)
-
-### 18. 'We can breathe': Israelis celebrate in Tel Aviv as Eisenkot sworn in as prime minister
+### 12. Ukraine: Four killed in car explosion in central Kyiv
 - **Fonti che ne parlano:** Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/2026/12/11/we-can-breathe-israelis-celebrate-in-tel-aviv-as-eisenkot-sworn-in-as-prime-minister)
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv)
+
+### 13. Ryanair data breach exposes personal details of 500,000 passengers
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf)
+
+### 14. Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [France24](https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile)
+
+### 15. Ukraine: Zelenskyy backs holiday ceasefires announced by Trump
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf)
+
+### 16. Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
+- **Fonti che ne parlano:** France24, New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html)
+
+### 17. Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html)
+
+### 18. Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection
+- **Fonti che ne parlano:** New York Times World, The Guardian World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html)
 
 ### 19. Uzbekistan’s Javokhir Sindarov dethrones Gukesh as world chess champion
 - **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
 - **Link:** [Euronews](https://www.euronews.com/2026/12/11/uzbekistans-javokhir-sindarov-dethrones-gukesh-as-world-chess-champion)
 
-### 20. Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term
-- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html)
-
-### 21. Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed
-- **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed)
-
-### 22. Canada has been quietly building its first ever foreign spy service, Carney says
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss)
-
-### 23. Sanremo: in gara Annalisa, Emma, Loredana Bertè e ⁠Achille Lauro TUTTI I CANTANTI
+### 20. Serie A: Como-Bologna 2-1
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/musica/2026/12/11/sanremo-in-gara-annalisa-emma-loredana-berte-e-achille-lauro-tutti-i-big_95acc344-dcb0-449c-855a-9414631282f3.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-sabato-alle-2045-in-campo-como-bologna-diretta_e2f0b957-ecf3-4955-926e-bbdfc7a33536.html)
 
-### 24. Carrier Snails Actively Choose What to Collect, a New Study Suggests
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html)
+### 21. ‘Our victory and their defeat,’ Catalan separatist leader upon return
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss)
 
-### 25. Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates)
+### 22. Iran's Mojtaba Khamenei declines title of top religious authority
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority)
 
-### 26. Milwaukee Islamic center shooting latest updates: one person killed and shooter also dead after ‘targeted attack on the Muslim community’, police chief says
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates)
-
-### 27. Maryland declares state of emergency as cyber-attacks affect government websites across US
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore)
-
-### 28. How the U.S. Economic War Broke Iran’s Once-Praised Health System
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html)
-
-### 29. Vertice con Meloni per accelerare sulla manovra, stop al bollo per i Suv
+### 23. Fischi per Conte ad Atreju, Donzelli si alza per calmare la platea
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-ad-atreju-da-patrioti-dire-basta-armi-a-kiev-rompere-linerzia-verso_2de9081e-7b82-4ce5-b15a-a17b2116abc3.html)
 
-### 30. Il Frosinone dà spettacolo, passa a Udine e insidia le grandi
+### 24. Italian police fire water cannon as clashes erupt at Rome protest
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss)
+
+### 25. ‘It is not getting better’: Poverty rises again in Milei’s Argentina
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss)
+
+### 26. In Gaza, Morocco balances ties with Israel and aid for Palestinians
+- **Fonti che ne parlano:** DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf)
+
+### 27. Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war)
+
+### 28. Massima allerta negli Usa dopo gli spari nella moschea di Milwaukee
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-il-frosinone-espugna-il-friuli-e-batte-3-2-ludinese-decide-monterisi-al-904-cronaca_3727f9f6-7555-4b89-93ec-d011ef56fa69.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/12/massima-allerta-negli-usa-dopo-gli-spari-nella-moschea-di-milwaukee_c46d8c86-d841-4d66-8d49-b3b59099f707.html)
+
+### 29. Resta il parere negativo di Giuli, la maggioranza è in stand by sul condono
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/12/fumata-nera-sul-condono-e-stallo-nella-maggioranza_f646bcd3-f136-41fe-ba9b-d7fb6037d4de.html)
+
+### 30. Mourning Jacky Liang, Asian New Yorkers grapple with what justice means
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss)
