@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 12/12/2026 alle 21:57 UTC_
+_Generata automaticamente il 13/12/2026 alle 21:17 UTC_
 
 ---
 
-### 1. Belgian prime minister resigns after failure to agree cost-cutting budget
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, New York Times World, Politico Europe, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget)
-
-### 2. Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, New York Times World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates)
-
-### 3. Gaza doctors save baby delivered from mother killed in Israeli air strike
-- **Fonti che ne parlano:** BBC World, France24, The Guardian World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
-
-### 4. Ex-Catalan president renews independence call after returning to Spain from exile
-- **Fonti che ne parlano:** BBC World, France24, The Guardian World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)
-
-### 5. Video shows smoke and damaged homes after huge blast at Serbian explosives factory
-- **Fonti che ne parlano:** BBC World, Euronews, Politico Europe
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory)
-
-### 6. Ethel Caterham, world's oldest person, dies at 117
-- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf)
-
-### 7. The Return of the Catalan Separatist
-- **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [France24](https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist)
-
-### 8. Trump signs spending bill, averting last-minute government shutdown
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss)
-
-### 9. Deadly Serbian arms factory blast hits a country with no government
-- **Fonti che ne parlano:** New York Times World, Politico Europe
+### 1. Deadly Serbian arms factory blast hits a country with no government
+- **Fonti che ne parlano:** France24, New York Times World, Politico Europe
 - **Link:** [Politico Europe](https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
-### 10. Punch, the internet-famous monkey, dies aged one at Japanese zoo
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss)
+### 2. Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, France24
+- **Link:** [Euronews](https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks)
 
-### 11. Mass protests in Rome and Berlin over Italy's government and Germany's far right
-- **Fonti che ne parlano:** Euronews, New York Times World
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right)
+### 3. An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html)
 
-### 12. Ukraine: Four killed in car explosion in central Kyiv
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv)
+### 4. Serbia explosion survivors describe waking to screams and blasts rocking homes
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)
 
-### 13. Ryanair data breach exposes personal details of 500,000 passengers
+### 5. French right-wing presidential candidate draws 15,000 people in first rally
+- **Fonti che ne parlano:** Al Jazeera, France24
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss)
+
+### 6. Burnham says he will try to confront Putin over video call at G20
+- **Fonti che ne parlano:** Politico Europe, The Guardian World
+- **Link:** [Politico Europe](https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+### 7. 'It's a catastrophe': Moment blast rips through Serbia explosives factory
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
 
-### 14. Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile)
+### 8. France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally
+- **Fonti che ne parlano:** France24, Politico Europe
+- **Link:** [Politico Europe](https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
-### 15. Ukraine: Zelenskyy backs holiday ceasefires announced by Trump
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf)
+### 9. Von der Leyen: Europe ‘ready to reset’ with Israel’s new government
+- **Fonti che ne parlano:** New York Times World, Politico Europe
+- **Link:** [Politico Europe](https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
-### 16. Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
-- **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html)
+### 10. Republicans win last two House seats of midterms following Louisiana runoffs
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)
 
-### 17. Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands
-- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html)
+### 11. France's hard left hails Greens' backing of Melenchon for president
+- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf)
 
-### 18. Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection
+### 12. Rallies for and against Israel's new government sweep Tel Aviv
+- **Fonti che ne parlano:** Al Jazeera, Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv)
+
+### 13. Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.
 - **Fonti che ne parlano:** New York Times World, The Guardian World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html)
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html)
 
-### 19. Uzbekistan’s Javokhir Sindarov dethrones Gukesh as world chess champion
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/11/uzbekistans-javokhir-sindarov-dethrones-gukesh-as-world-chess-champion)
+### 14. Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion
+- **Fonti che ne parlano:** Al Jazeera, New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html)
 
-### 20. Serie A: Como-Bologna 2-1
+### 15. Pope Leo announces his first new cardinals, including Paris archbishop
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop)
+
+### 16. Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available
+- **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney)
+
+### 17. Canada and India will cut or eliminate most bilateral tariffs, Carney says
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)
+
+### 18. Belgium's prime minister resigns after failed budget negotiations
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)
+
+### 19. Gaza doctors save baby delivered from mother killed in Israeli air strike
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
+
+### 20. Serie A: in campo Napoli-Milan 1-1 DIRETTA
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-sabato-alle-2045-in-campo-como-bologna-diretta_e2f0b957-ecf3-4955-926e-bbdfc7a33536.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-domenica-alle-2045-in-campo-napoli-milan-diretta_756b86a8-6d81-446c-b14c-3c49e3073cb6.html)
 
-### 21. ‘Our victory and their defeat,’ Catalan separatist leader upon return
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss)
-
-### 22. Iran's Mojtaba Khamenei declines title of top religious authority
+### 21. Israel's Eisenkot expected to meet Trump in Florida later this month
 - **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority)
+- **Link:** [France24](https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month)
 
-### 23. Fischi per Conte ad Atreju, Donzelli si alza per calmare la platea
+### 22. About 40 Indian miners trapped after explosion in coal mine
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine)
+
+### 23. Burnham discussed football regulator with Man City executives at 2023 meeting
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting)
+
+### 24. ll Papa nomina i primi cardinali, dalla Curia a New York 7 porpore a febbraio
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-ad-atreju-da-patrioti-dire-basta-armi-a-kiev-rompere-linerzia-verso_2de9081e-7b82-4ce5-b15a-a17b2116abc3.html)
+- **Link:** [ANSA](https://www.ansa.it/vaticano/notizie/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_0c13c8ca-01d5-45c3-ad19-02b42146ef3a.html)
 
-### 24. Italian police fire water cannon as clashes erupt at Rome protest
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss)
+### 25. Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb)
 
-### 25. ‘It is not getting better’: Poverty rises again in Milei’s Argentina
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss)
+### 26. Conte-Schlein,un vertice per chiarirsi su programma e prospettive
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html)
 
-### 26. In Gaza, Morocco balances ties with Israel and aid for Palestinians
+### 27. Foreign Minister Lapid says Israel will reset international relations
 - **Fonti che ne parlano:** DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf)
 
-### 27. Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks
-- **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war)
-
-### 28. Massima allerta negli Usa dopo gli spari nella moschea di Milwaukee
+### 28. Sci: trionfo azzurro a Beaver Creek con la vittoria di Goggia e Bassino seconda
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/12/massima-allerta-negli-usa-dopo-gli-spari-nella-moschea-di-milwaukee_c46d8c86-d841-4d66-8d49-b3b59099f707.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/2026/12/13/sci-cdm-goggia-vince-il-superg-di-beaver-creek-con-bassino-2a-e-trionfo_feb8d835-67f4-4d98-bc82-1f58aed49c66.html)
 
-### 29. Resta il parere negativo di Giuli, la maggioranza è in stand by sul condono
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/12/fumata-nera-sul-condono-e-stallo-nella-maggioranza_f646bcd3-f136-41fe-ba9b-d7fb6037d4de.html)
+### 29. Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up
+- **Fonti che ne parlano:** New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html)
 
-### 30. Mourning Jacky Liang, Asian New Yorkers grapple with what justice means
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss)
+### 30. A Chance for a U.S.-Israel Reset
+- **Fonti che ne parlano:** New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html)
