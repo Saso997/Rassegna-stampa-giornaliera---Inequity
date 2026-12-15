@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 13/12/2026 alle 21:17 UTC_
+_Generata automaticamente il 15/12/2026 alle 01:20 UTC_
 
 ---
 
-### 1. Deadly Serbian arms factory blast hits a country with no government
-- **Fonti che ne parlano:** France24, New York Times World, Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+### 1. Israel to return ambassador to Spain as Eisenkot government seeks to mend ties
+- **Fonti che ne parlano:** BBC World, Euronews, France24, The Guardian World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties)
 
-### 2. Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks)
+### 2. Russia confirms three Christmas and New Year ceasefires in Ukraine
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews, France24
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf)
 
-### 3. An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html)
+### 3. 🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24, The Guardian World
+- **Link:** [France24](https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94)
 
-### 4. Serbia explosion survivors describe waking to screams and blasts rocking homes
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)
+### 4. Serbians return to devastated homes to collect belongings after deadly factory blasts
+- **Fonti che ne parlano:** Euronews, France24, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return)
 
-### 5. French right-wing presidential candidate draws 15,000 people in first rally
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss)
+### 5. Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says)
 
-### 6. Burnham says he will try to confront Putin over video call at G20
-- **Fonti che ne parlano:** Politico Europe, The Guardian World
-- **Link:** [Politico Europe](https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+### 6. Rescuers race to reach more than 50 workers feared trapped after India mine blast
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast)
 
-### 7. 'It's a catastrophe': Moment blast rips through Serbia explosives factory
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
+### 7. Earthquake in Northwest China Kills at Least 62
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24, New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html)
 
-### 8. France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally
-- **Fonti che ne parlano:** France24, Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+### 8. Israel's government backs state inquiry into 7 October 2023 security failures
+- **Fonti che ne parlano:** BBC World, Euronews, The Guardian World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures)
 
-### 9. Von der Leyen: Europe ‘ready to reset’ with Israel’s new government
-- **Fonti che ne parlano:** New York Times World, Politico Europe
-- **Link:** [Politico Europe](https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+### 9. China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions
+- **Fonti che ne parlano:** BBC World, Euronews, The Guardian World
+- **Link:** [Euronews](https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi)
 
-### 10. Republicans win last two House seats of midterms following Louisiana runoffs
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)
+### 10. Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88)
 
-### 11. France's hard left hails Greens' backing of Melenchon for president
-- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf)
-
-### 12. Rallies for and against Israel's new government sweep Tel Aviv
-- **Fonti che ne parlano:** Al Jazeera, Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv)
-
-### 13. Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.
+### 11. Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live
 - **Fonti che ne parlano:** New York Times World, The Guardian World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html)
+- **Link:** [The Guardian World](https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered)
 
-### 14. Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion
-- **Fonti che ne parlano:** Al Jazeera, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html)
+### 12. G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies
+- **Fonti che ne parlano:** France24, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates)
 
-### 15. Pope Leo announces his first new cardinals, including Paris archbishop
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop)
+### 13. Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
+- **Fonti che ne parlano:** ANSA, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss)
 
-### 16. Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available
-- **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney)
-
-### 17. Canada and India will cut or eliminate most bilateral tariffs, Carney says
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)
-
-### 18. Belgium's prime minister resigns after failed budget negotiations
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)
-
-### 19. Gaza doctors save baby delivered from mother killed in Israeli air strike
+### 14. Warren Buffett’s will sets aside millions for his longtime employees
 - **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details)
 
-### 20. Serie A: in campo Napoli-Milan 1-1 DIRETTA
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-domenica-alle-2045-in-campo-napoli-milan-diretta_756b86a8-6d81-446c-b14c-3c49e3073cb6.html)
+### 15. US judge dismisses latest criminal case against former FBI director James Comey
+- **Fonti che ne parlano:** Al Jazeera, France24
+- **Link:** [France24](https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey)
 
-### 21. Israel's Eisenkot expected to meet Trump in Florida later this month
-- **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month)
+### 16. BP announces $3.6bn deal to exit North Sea after more than 60 years
+- **Fonti che ne parlano:** France24, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy)
 
-### 22. About 40 Indian miners trapped after explosion in coal mine
-- **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine)
+### 17. Diplomacy and Trump branding collide at G20 summit
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss)
 
-### 23. Burnham discussed football regulator with Man City executives at 2023 meeting
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting)
+### 18. At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says
+- **Fonti che ne parlano:** BBC World, Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi)
 
-### 24. ll Papa nomina i primi cardinali, dalla Curia a New York 7 porpore a febbraio
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/vaticano/notizie/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_0c13c8ca-01d5-45c3-ad19-02b42146ef3a.html)
+### 19. Storks and kingfishers to feature on redesigned euro banknotes
+- **Fonti che ne parlano:** Politico Europe, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes)
 
-### 25. Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb)
+### 20. EU drops Russian tourist ban from sanctions package to Denmark’s dismay
+- **Fonti che ne parlano:** Politico Europe, The Guardian World
+- **Link:** [Politico Europe](https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
-### 26. Conte-Schlein,un vertice per chiarirsi su programma e prospettive
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html)
+### 21. UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general
+- **Fonti che ne parlano:** Politico Europe, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general)
 
-### 27. Foreign Minister Lapid says Israel will reset international relations
-- **Fonti che ne parlano:** DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf)
+### 22. Serbia explosion death toll rises to 14 as thousands still displaced
+- **Fonti che ne parlano:** BBC World, New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)
 
-### 28. Sci: trionfo azzurro a Beaver Creek con la vittoria di Goggia e Bassino seconda
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/2026/12/13/sci-cdm-goggia-vince-il-superg-di-beaver-creek-con-bassino-2a-e-trionfo_feb8d835-67f4-4d98-bc82-1f58aed49c66.html)
-
-### 29. Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up
+### 23. G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit
 - **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html)
+- **Link:** [New York Times World](https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit)
 
-### 30. A Chance for a U.S.-Israel Reset
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html)
+### 24. North Korea sets nuclear programme goals, defying calls to denuclearise
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss)
+
+### 25. Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs)
+
+### 26. European leaders confront Putin over Ukraine war at G20 summit
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit)
+
+### 27. Is US political rhetoric fuelling anti-Muslim violence?
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss)
+
+### 28. Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss)
+
+### 29. Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects)
+
+### 30. ‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates)
