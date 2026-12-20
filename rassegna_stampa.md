@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 19/12/2026 alle 11:49 UTC_
+_Generata automaticamente il 20/12/2026 alle 11:56 UTC_
 
 ---
 
-### 1. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-- **Fonti che ne parlano:** ANSA, BBC World, DW (Deutsche Welle), France24
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
+### 1. Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more
+- **Fonti che ne parlano:** Al Jazeera, BBC World, DW (Deutsche Welle), Euronews, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more)
 
-### 2. Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia
-- **Fonti che ne parlano:** BBC World, Politico Europe, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia)
+### 2. Romania accuses Russia of attacking three cargo ships in Nato country's waters
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
 
-### 3. Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto)
+### 3. Jordan executes nine people convicted of terrorism offences
+- **Fonti che ne parlano:** ANSA, Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences)
 
-### 4. German states appoint working group to examine possible AfD ban
-- **Fonti che ne parlano:** New York Times World, Politico Europe, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd)
-
-### 5. 15 women and children drown as migrant boat hits rocks off Lampedusa
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, France24
-- **Link:** [France24](https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa)
-
-### 6. The Canadian Books We Loved in 2026
+### 4. Hezbollah supporters set for show of force in major Beirut rally
 - **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html)
+- **Link:** [France24](https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally)
 
-### 7. France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget
-- **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html)
+### 5. At least 29 police officers injured as Israeli anti-government protests turn violent
+- **Fonti che ne parlano:** BBC World, Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent)
 
-### 8. Powerful floods leave 11 dead and more missing in Ecuador
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss)
+### 6. Pakistan and India summon diplomats over border incident
+- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss)
 
-### 9. Trump to meet North Korean leader Kim Jong-un 'sometime next year'
+### 7. Vance calls out hecklers as he's booed at conservative conference
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
+
+### 8. Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says
+- **Fonti che ne parlano:** Euronews, France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says)
+
+### 9. US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific
+- **Fonti che ne parlano:** Al Jazeera, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors)
+
+### 10. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)
+
+### 11. Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'
+- **Fonti che ne parlano:** France24, The Guardian World
+- **Link:** [France24](https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere)
+
+### 12. Anglo American copper mine in Chile ordered to suspend operations after spill
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss)
+
+### 13. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss)
+
+### 14. Rubio says Somali refugees in US without permanent residence status can be deported
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department)
+
+### 15. Trump administration reportedly moves to send Israel $7bn in offensive weapons
+- **Fonti che ne parlano:** Euronews, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons)
+
+### 16. Trump to meet North Korean leader Kim Jong-un 'sometime next year'
 - **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
 - **Link:** [Euronews](https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year)
 
-### 10. Trump tells South Korean president US troops will be pulled unless trade deficit reduced
-- **Fonti che ne parlano:** Al Jazeera, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced)
-
-### 11. Woman very seriously injured on ride at Glasgow indoor carnival
-- **Fonti che ne parlano:** New York Times World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride)
-
-### 12. First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment
-- **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment)
-
-### 13. Japan approves major defence spending boost in response to 'strong sense of crisis'
-- **Fonti che ne parlano:** BBC World, France24
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss)
-
-### 14. US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)
-
-### 15. French government passes 2027 budget after surviving all no-confidence votes
-- **Fonti che ne parlano:** France24, Politico Europe
-- **Link:** [France24](https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes)
-
-### 16. Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting
-- **Fonti che ne parlano:** Euronews, New York Times World
-- **Link:** [Euronews](https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh)
-
-### 17. Miliband warns US against renewing hostilities against Iran
-- **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran)
-
-### 18. Why is the world fighting over AI chips?
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss)
-
-### 19. Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità
+### 17. Serie A: Bologna-Fiorentina in campo 1-0 DIRETTA
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-bologna-fiorentina-in-campo-diretta_9bda0cbb-6002-42c1-bd67-a9b14c851ed9.html)
 
-### 20. Short Story
-- **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/19/briefing/short-story.html)
-
-### 21. UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss)
-
-### 22. Hamas accusa Eisenkot: 'Palese disprezzo del cessate il fuoco a Gaza'
+### 18. Migranti, pronta una missione dell'Italia in Ruanda
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/19/hamas-accusa-eisenkot-palese-disprezzo-del-cessate-il-fuoco-a-gaza_77b1e0f9-53ec-4394-bd3f-5e40d458d970.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html)
 
-### 23. Vittorie e allegria: auguri Alberto Tomba, 60 anni di vita esagerata
+### 19. Iran, a 13 anni sfida il regime e invade il campo a volto scoperto
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/sci/2026/12/18/tomba-brinda-ai-suoi-591-dai-fan-ancora-grazie-alberto_060553c6-f4e3-4df1-9a1e-fa5107ff7dc6.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/20/iran-a-13-anni-sfida-il-regime-e-invade-il-campo-a-volto-scoperto_e42476fd-35cb-476d-b465-bb1736920c0f.html)
 
-### 24. Aggredisce una ragazza all'università a Milano, disposto il carcere
+### 20. Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-una-ragazza-alluniversita-a-milano-disposto-il-carcere_57df6f3c-290f-4b6f-8dc3-4e622b3c4c5e.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html)
 
-### 25. Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss)
+### 21. Jordan executes three men over deadly church shooting
+- **Fonti che ne parlano:** BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss)
 
-### 26. Naufragio a Lampedusa: oggi recuperati altri quattro corpi, due sono bambini
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html)
-
-### 27. Israel launches large-scale ‘military operation’ in occupied West Bank
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss)
-
-### 28. Proposed $7bn US weapons deal for Israel: What we know
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss)
-
-### 29. Rio beaches zero-tolerance operation ’targeting Black and poor people’
+### 22. Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people)
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates)
 
-### 30. Trump threatens to withdraw US troops from South Korea over trade and defence costs
+### 23. Hezbollah rallies near government HQ as Lebanon power struggle intensifies
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss)
+
+### 24. Weakened but not finished? Lebanon grapples with Hezbollah’s future
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss)
+
+### 25. No 10 tries to find source of briefing against king in House of Lords row
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row)
+
+### 26. Macchie bianche nella Cappella Sistina, verifiche sugli affreschi
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html)
+
+### 27. Crolla un muro di contenimento, morte due amiche nell'auto parcheggiata
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html)
+
+### 28. More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island)
+
+### 29. Latest news bulletin | December 20th, 2026 – Morning
 - **Fonti che ne parlano:** Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs)
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning)
+
+### 30. Animal health regulator refused to visit salmon farms where 2.6m fish died
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died)
