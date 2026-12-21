@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 20/12/2026 alle 11:56 UTC_
+_Generata automaticamente il 21/12/2026 alle 14:53 UTC_
 
 ---
 
-### 1. Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more
-- **Fonti che ne parlano:** Al Jazeera, BBC World, DW (Deutsche Welle), Euronews, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more)
+### 1. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+- **Fonti che ne parlano:** Al Jazeera, BBC World, DW (Deutsche Welle), New York Times World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
 
-### 2. Romania accuses Russia of attacking three cargo ships in Nato country's waters
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
+### 2. Ukraine says fresh strikes on Crimean Bridge have fully cut transport
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, New York Times World
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf)
 
-### 3. Jordan executes nine people convicted of terrorism offences
-- **Fonti che ne parlano:** ANSA, Euronews
+### 3. Lead singer Frankie Valli of The Four Seasons passes away aged 92
+- **Fonti che ne parlano:** Al Jazeera, BBC World, France24
+- **Link:** [France24](https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92)
+
+### 4. US Senate passes AI chip export control bill in wake of Nvidia scandal
+- **Fonti che ne parlano:** Euronews, France24, The Guardian World
+- **Link:** [France24](https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal)
+
+### 5. French foreign minister enters Gaza after 38-day-old girl dies of hypothermia
+- **Fonti che ne parlano:** France24, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia)
+
+### 6. Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order)
+
+### 7. Thailand finds more than 120 migrants on island as human trafficking probe widens
+- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens)
+
+### 8. European investigators to help Serbia establish cause of deadly explosion
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss)
+
+### 9. Deadly flash floods leave a trail of destruction in Ecuador
+- **Fonti che ne parlano:** Euronews, France24
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador)
+
+### 10. EU sends experts to Serbia to help investigate explosives factory blasts
+- **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts)
+
+### 11. Storm Diane batters Spain with huge waves and powerful winds
+- **Fonti che ne parlano:** Euronews, The Guardian World
+- **Link:** [Euronews](https://www.euronews.com/video/2026/12/21/storm-diane-batters-spain-with-huge-waves-and-powerful-winds)
+
+### 12. Eurostar hit by cyber-attack that may have stolen customer travel details
+- **Fonti che ne parlano:** Politico Europe, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe)
+
+### 13. France’s Macron to visit peacekeepers as tension rises in Lebanon
+- **Fonti che ne parlano:** Al Jazeera, France24
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss)
+
+### 14. Twelve killed after lorry hits bus on highway in UAE's Sharjah
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss)
+
+### 15. China confirms first Mers virus cases since 2015, including one death
+- **Fonti che ne parlano:** New York Times World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death)
+
+### 16. Jordan executes nine people convicted of terrorism offences
+- **Fonti che ne parlano:** Euronews, France24
 - **Link:** [Euronews](https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences)
 
-### 4. Hezbollah supporters set for show of force in major Beirut rally
-- **Fonti che ne parlano:** France24, New York Times World
-- **Link:** [France24](https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally)
-
-### 5. At least 29 police officers injured as Israeli anti-government protests turn violent
-- **Fonti che ne parlano:** BBC World, Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent)
-
-### 6. Pakistan and India summon diplomats over border incident
-- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle)
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss)
-
-### 7. Vance calls out hecklers as he's booed at conservative conference
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
-
-### 8. Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says)
-
-### 9. US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific
-- **Fonti che ne parlano:** Al Jazeera, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors)
-
-### 10. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)
-
-### 11. Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'
-- **Fonti che ne parlano:** France24, The Guardian World
-- **Link:** [France24](https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere)
-
-### 12. Anglo American copper mine in Chile ordered to suspend operations after spill
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss)
-
-### 13. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
-- **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss)
-
-### 14. Rubio says Somali refugees in US without permanent residence status can be deported
-- **Fonti che ne parlano:** BBC World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department)
-
-### 15. Trump administration reportedly moves to send Israel $7bn in offensive weapons
+### 17. Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut
 - **Fonti che ne parlano:** Euronews, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons)
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon)
 
-### 16. Trump to meet North Korean leader Kim Jong-un 'sometime next year'
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year)
+### 18. Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured
+- **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured)
 
-### 17. Serie A: Bologna-Fiorentina in campo 1-0 DIRETTA
+### 19. House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates)
+
+### 20. Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates)
+
+### 21. Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates)
+
+### 22. Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-bologna-fiorentina-in-campo-diretta_9bda0cbb-6002-42c1-bd67-a9b14c851ed9.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_20cb674c-83f5-4c0d-8b33-04430980bded.html)
 
-### 18. Migranti, pronta una missione dell'Italia in Ruanda
+### 23. Ohio man rescued alive after being trapped bottom of a silo for nine hours
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo)
+
+### 24. Addio a Frankie Valli, il falsetto italoamericano che conquistò l'America
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/morto-a-92-anni-frankie-valli-frontman-dei-four-seasons_5a2815c1-2c57-42bf-b80b-500b6fbad9f9.html)
 
-### 19. Iran, a 13 anni sfida il regime e invade il campo a volto scoperto
+### 25. EU says it’s perturbed by reports linking Russia to Serbian explosion
+- **Fonti che ne parlano:** Politico Europe
+- **Link:** [Politico Europe](https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+### 26. Russia rejects links to Serbia blast as EU investigators launch probe
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss)
+
+### 27. Second challenge to Wimbledon tennis site expansion dismissed by court of appeal
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal)
+
+### 28. Anziano e badante cadono nella tromba dell'ascensore, lui muore
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/20/iran-a-13-anni-sfida-il-regime-e-invade-il-campo-a-volto-scoperto_e42476fd-35cb-476d-b465-bb1736920c0f.html)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/21/anziano-e-badante-cadono-nella-tromba-dellascensore-lui-muore_8a176e95-f2ce-4e66-8965-fdf3e27e4341.html)
 
-### 20. Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html)
-
-### 21. Jordan executes three men over deadly church shooting
+### 29. China threatens measures against US laws to restrict AI chip exports
 - **Fonti che ne parlano:** BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
 
-### 22. Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates)
-
-### 23. Hezbollah rallies near government HQ as Lebanon power struggle intensifies
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss)
-
-### 24. Weakened but not finished? Lebanon grapples with Hezbollah’s future
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss)
-
-### 25. No 10 tries to find source of briefing against king in House of Lords row
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row)
-
-### 26. Macchie bianche nella Cappella Sistina, verifiche sugli affreschi
+### 30. Nuovo scossone al Mic, Giuli rimuove la capo di gabinetto Gemignani
 - **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html)
-
-### 27. Crolla un muro di contenimento, morte due amiche nell'auto parcheggiata
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html)
-
-### 28. More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island
-- **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island)
-
-### 29. Latest news bulletin | December 20th, 2026 – Morning
-- **Fonti che ne parlano:** Euronews
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning)
-
-### 30. Animal health regulator refused to visit salmon farms where 2.6m fish died
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died)
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/21/nuovo-scossone-al-mic-giuli-rimuove-la-capo-di-gabinetto-gemignani_d092eb5e-7fbd-4374-ad40-f47626712095.html)
