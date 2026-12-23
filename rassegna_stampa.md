@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 22/12/2026 alle 13:50 UTC_
+_Generata automaticamente il 23/12/2026 alle 13:32 UTC_
 
 ---
 
-### 1. Iran blames US for Iraq strike that killed three Iranians and an Iraqi
-- **Fonti che ne parlano:** Al Jazeera, BBC World, DW (Deutsche Welle)
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss)
+### 1. Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
+- **Fonti che ne parlano:** Al Jazeera, BBC World, DW (Deutsche Welle), France24, New York Times World, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
 
-### 2. India bans ‘overseas citizens’, foreigners from antigovernment protests
-- **Fonti che ne parlano:** Al Jazeera, BBC World, DW (Deutsche Welle)
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss)
+### 2. No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24, The Guardian World
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss)
 
-### 3. Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html)
+### 3. Clint Eastwood, Hollywood star and director, dies at 96
+- **Fonti che ne parlano:** ANSA, DW (Deutsche Welle), France24
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf)
 
-### 4. Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great
+### 4. New Israeli PM Eisenkot arrives in US ahead of first face-to-face talks with Trump
+- **Fonti che ne parlano:** Al Jazeera, BBC World, Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks)
+
+### 5. Hezbollah supporters block roads in escalated anti-government protests in Beirut
+- **Fonti che ne parlano:** BBC World, France24, New York Times World
+- **Link:** [France24](https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut)
+
+### 6. Clint Eastwood, Oscar-winning Hollywood director, dies aged 96
+- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle), France24
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss)
+
+### 7. Serbia's student movement finally agrees choice for PM two months after ousting Vučić
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss)
 
-### 5. Drone strike in Iraq kills at least four as Iran hits Kuwait base
+### 8. SpaceX achieves historic milestone in bid for fully reusable rockets
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), Euronews
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf)
+
+### 9. Ukraine claims first successful use of its own ballistic missile
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), New York Times World
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf)
+
+### 10. Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal
+- **Fonti che ne parlano:** Al Jazeera, Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal)
+
+### 11. Hollywood mourns death of screen legend Clint Eastwood | First Thing
+- **Fonti che ne parlano:** France24, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood)
+
+### 12. Trump confirms deal to sell historic property near White House to his library foundation
+- **Fonti che ne parlano:** BBC World, Euronews
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)
+
+### 13. Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut
+- **Fonti che ne parlano:** Al Jazeera, DW (Deutsche Welle)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss)
+
+### 14. Christmas comes early for Spain's El Gordo lottery winners
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf)
+
+### 15. India-Bangladesh tensions simmer as Hasina signals bid to return
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss)
+
+### 16. North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup
+- **Fonti che ne parlano:** Euronews, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy)
+
+### 17. Drone strike in Iraq kills at least four as Iran hits Kuwait base
 - **Fonti che ne parlano:** Euronews, New York Times World
 - **Link:** [Euronews](https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base)
 
-### 6. Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq
-- **Fonti che ne parlano:** DW (Deutsche Welle), The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq)
-
-### 7. Beirut port blast judge issues new arrest warrants for former senior officials
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss)
-
-### 8. Serbia blast death toll rises to 20 as Russia continues to deny involvement
-- **Fonti che ne parlano:** Al Jazeera, BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss)
-
-### 9. EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'
-- **Fonti che ne parlano:** BBC World, France24
-- **Link:** [France24](https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures)
-
-### 10. Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu
-- **Fonti che ne parlano:** BBC World, France24
-- **Link:** [France24](https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu)
-
-### 11. Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing
-- **Fonti che ne parlano:** Euronews, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel)
-
-### 12. Residents of Ecuador town buried by mudslide after El Niño rains say aid is insufficient
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/2026/12/22/residents-of-ecuador-town-buried-by-mudslide-after-el-nino-rains-say-aid-is-insufficient)
-
-### 13. US Congress approves restrictions on AI chip exports
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf)
-
-### 14. Iran to refer UAE to UN Security Council over official’s claim on strikes
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss)
-
-### 15. Thousands of Legal Immigrants Are Losing U.S. Health Insurance
-- **Fonti che ne parlano:** Euronews, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html)
-
-### 16. Argentina court to announce verdict in trial over Maradona’s 2020 death
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [Al Jazeera](https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss)
-
-### 17. Australia warns of growing cyberattack threat and increasingly sophisticated tactics
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [France24](https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics)
-
-### 18. SpaceX launches world's largest rocket, successfully catches booster
-- **Fonti che ne parlano:** BBC World, France24
-- **Link:** [France24](https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft)
-
-### 19. UN forced to appoint caretaker secretary general as UK row with UAE deepens
-- **Fonti che ne parlano:** New York Times World, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh)
-
-### 20. Germany: Resistance is mounting against the far-right AfD's measures
-- **Fonti che ne parlano:** DW (Deutsche Welle), Politico Europe
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf)
-
-### 21. Storm Diane batters Spain with huge waves and powerful winds
-- **Fonti che ne parlano:** Euronews, The Guardian World
-- **Link:** [Euronews](https://www.euronews.com/video/2026/12/21/storm-diane-batters-spain-with-huge-waves-and-powerful-winds)
-
-### 22. Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live
+### 18. Home Bargains pays out nearly £60m to one of wealthiest families in Britain
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates)
+- **Link:** [The Guardian World](https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail)
 
-### 23. ‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs
+### 19. Pizzaballa: disumane e inaccettabili le aggressioni agli arabi in Israele
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/23/pizzaballa-disumane-e-inaccettabili-le-aggressioni-agli-arabi-in-israele_10fcb2a7-9b60-4bb1-873c-d631765b84a7.html)
+
+### 20. Ucraina, Zelensky: oltre 70 missili in 6 ondate, Putin festeggia il Natale con la morte
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/2026/12/23/ucraina-zelensky-oltre-70-missili-in-6-ondate-putin-festeggia-il-natale-con-la-morte_82994d48-e6a9-429e-b652-5c7d024d4189.html)
+
+### 21. Franco Nero: "Clint Eastwood era di poche parole e grande presenza fisica"
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/2026/12/23/franco-nero-clint-eastwood-era-di-poche-parole-e-grande-presenza-fisica_6a9aec18-addd-4792-9ec1-530c344d0659.html)
+
+### 22. Mistletoe claims world record for largest genome ever assembled
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled)
+
+### 23. Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live
+- **Fonti che ne parlano:** The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update)
+
+### 24. Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan
+- **Fonti che ne parlano:** New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html)
+
+### 25. Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out
 - **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss)
 
-### 24. Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news)
+### 26. Japan’s Akira Santillan given record seven-year tennis doping ban
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss)
 
-### 25. US pacific northwest hit by snowstorm
+### 27. Nvidia scandal: Is the US national security at risk?
 - **Fonti che ne parlano:** France24
-- **Link:** [France24](https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm)
+- **Link:** [France24](https://www.france24.com/en/video/20261223-nvidia-scandal-is-the-us-national-security-at-risk)
 
-### 26. Lascia anche la direttrice generale di Gabinetto del ministero della Cultura
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html)
-
-### 27. Chinese spies thought to have targeted US news site reporting on national security
+### 28. Rude awakening: Austrian man fined €150 for loud alarm clock
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network)
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock)
 
-### 28. ‘Scrooges’ cancel Hampstead’s mixed Christmas Day swim
+### 29. MacKenzie Scott gives $4.5m to Gullah Geechee organizations in South Carolina
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim)
+- **Link:** [The Guardian World](https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina)
 
-### 29. ++ Fonti Mic, nessun caos, normale avvicendamento staff ++
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/flash/2026/12/22/-fonti-mic-nessun-caos-normale-avvicendamento-staff-_8ee52200-7ad8-4040-83c1-938b7f1b171d.html)
-
-### 30. Judge calls on digital platforms for full disclosure as sixth man jailed in Joanne Young case
+### 30. Family values: Trump sons’ business dealings in Democrats’ sights in 2027
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young)
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats)
