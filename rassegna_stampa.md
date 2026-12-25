@@ -1,125 +1,125 @@
 # Rassegna stampa - Europa e Mondo
 
-_Generata automaticamente il 24/12/2026 alle 13:39 UTC_
+_Generata automaticamente il 25/12/2026 alle 13:30 UTC_
 
 ---
 
-### 1. Live: EU, European leaders back Ukraine's call for continuous truce until January 8
+### 1. Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened
+- **Fonti che ne parlano:** BBC World, New York Times World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates)
+
+### 2. Why talk of US military action against Cuba is growing
 - **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss)
 
-### 2. US and China extend trade truce by six months, freezing tariffs until July
-- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july)
+### 3. In pictures: Santa Claus pops up in unexpected places around the world this Christmas
+- **Fonti che ne parlano:** Al Jazeera, France24, New York Times World
+- **Link:** [France24](https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas)
 
-### 3. Guyana's Catherine Pollard sworn in as caretaker UN secretary-general
-- **Fonti che ne parlano:** DW (Deutsche Welle), Euronews, France24
-- **Link:** [France24](https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general)
+### 4. Christmas storm brings snow and rain and threatens US holiday travelers
+- **Fonti che ne parlano:** BBC World, Euronews, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us)
 
-### 4. Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
+### 5. No money, no homes, no hope: Nepal flood survivors despair at slow progress
+- **Fonti che ne parlano:** New York Times World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress)
+
+### 6. Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html)
+
+### 7. Russian attacks kill two in Ukraine amid claims of Christmas truce violations
+- **Fonti che ne parlano:** Al Jazeera, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations)
+
+### 8. Australian mainland set for first white Christmas in 20 years
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss)
+
+### 9. At least 115 people killed in DR Congo after days of flooding in Kinshasa
 - **Fonti che ne parlano:** BBC World, France24
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
+- **Link:** [France24](https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa)
 
-### 5. Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says
-- **Fonti che ne parlano:** France24, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home)
+### 10. Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides
+- **Fonti che ne parlano:** DW (Deutsche Welle), France24
+- **Link:** [France24](https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides)
 
-### 6. Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia
-- **Fonti che ne parlano:** France24, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia)
+### 11. What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh
+- **Fonti che ne parlano:** BBC World, France24
+- **Link:** [France24](https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence)
 
-### 7. At least two killed in explosion at chemical plant in northern China according to state media
-- **Fonti che ne parlano:** Euronews, France24
-- **Link:** [Euronews](https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me)
+### 12. Syrian Christians celebrate third Christmas after al-Assad's fall
+- **Fonti che ne parlano:** Al Jazeera, Euronews
+- **Link:** [Euronews](https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall)
 
-### 8. Russia Attacks Ukraine Ahead of Christmas Truce
-- **Fonti che ne parlano:** Al Jazeera, New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html)
+### 13. Mainland Australia experiences rare Christmas snow in midst of summer
+- **Fonti che ne parlano:** BBC World, The Guardian World
+- **Link:** [The Guardian World](https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer)
 
-### 9. Death toll from Peru mudslide linked to El Nino rises to 61
-- **Fonti che ne parlano:** Al Jazeera, France24
-- **Link:** [France24](https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino)
+### 14. Germany news: Christmas marked around the country
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/germany-news-christmas-marked-around-the-country/live-80290454?maca=en-rss-en-all-1573-rdf)
 
-### 10. Singapore police fatally shoot bus driver after expressway rampage injures 21 people
+### 15. Peru landslide death toll climbs to 64 as rescue operations continue
+- **Fonti che ne parlano:** Al Jazeera, BBC World
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss)
+
+### 16. Pakistan: Suicide bombing at funeral kills at least 27 people
+- **Fonti che ne parlano:** DW (Deutsche Welle), New York Times World
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf)
+
+### 17. Meta ordered to stop selling smart glasses in the Netherlands
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf)
+
+### 18. US, China extend trade truce by six months amid AI chip tensions
+- **Fonti che ne parlano:** BBC World, DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf)
+
+### 19. Singapore police fatally shoot bus driver after expressway rampage injures 21 people
 - **Fonti che ne parlano:** BBC World, The Guardian World
 - **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage)
 
-### 11. Dozens killed by El Niño-fueled heavy rain in Peru
-- **Fonti che ne parlano:** DW (Deutsche Welle), France24
-- **Link:** [France24](https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru)
+### 20. Iran: Victims without justice one year after protests
+- **Fonti che ne parlano:** DW (Deutsche Welle)
+- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf)
 
-### 12. Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow
-- **Fonti che ne parlano:** BBC World, Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-)
-
-### 13. UK renews calls for release of Jimmy Lai following reports he is in hospital
-- **Fonti che ne parlano:** BBC World, New York Times World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss)
-
-### 14. North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup
-- **Fonti che ne parlano:** Euronews, The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy)
-
-### 15. Meloni in Bosnia in visita al contingente italiano
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html)
-
-### 16. Duplice femminicidio, la figlia ripeteva: 'Voglio stare lontana da lui'
-- **Fonti che ne parlano:** ANSA
-- **Link:** [ANSA](https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-figlia-ripeteva-voglio-stare-lontana-da-lui_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html)
-
-### 17. Why a Baltimore imam carried a rifle during Friday prayer sermon
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss)
-
-### 18. Huge fire rips through hundreds of homes in Cape Town
-- **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss)
-
-### 19. Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return
+### 21. London’s Biggest Christmas Tradition Is Turning Everything Off
 - **Fonti che ne parlano:** New York Times World
-- **Link:** [New York Times World](https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html)
+- **Link:** [New York Times World](https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html)
 
-### 20. Peru landslide death toll jumps as rescue efforts continue
-- **Fonti che ne parlano:** BBC World
-- **Link:** [BBC World](https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss)
-
-### 21. Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live
+### 22. ‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave
 - **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates)
+- **Link:** [The Guardian World](https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock)
 
-### 22. Milei pretends to cry at opposition after budget win in Congress
-- **Fonti che ne parlano:** Euronews
-- **Link:** [Euronews](https://www.euronews.com/2026/12/24/milei-pretends-to-cry-at-opposition-after-budget-win-in-congress)
+### 23. From the ISS to Paris concert halls: Some of the women who made history in 2026
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026)
 
-### 23. Trump administration blocked from deporting Somali immigrants admitted as refugees
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump)
-
-### 24. They were promised student loan forgiveness. Then nothing happened
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened)
-
-### 25. ‘A weird lost format’: inside the UK’s last dedicated cassette shop
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop)
-
-### 26. When the US banned Christmas
-- **Fonti che ne parlano:** The Guardian World
-- **Link:** [The Guardian World](https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history)
-
-### 27. ‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot
+### 24. Christmas travel disrupted as storms, floods hit US: What’s the latest?
 - **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss)
 
-### 28. How advertising and commerce shaped Christmas traditions
+### 25. Stubb: 'Il drone abbattuto la notte del 23 dicembre era un missile russo'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html)
+
+### 26. ‘Somali refugees can seek other relief options against deportation,’ says U
 - **Fonti che ne parlano:** Al Jazeera
-- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss)
+- **Link:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss)
 
-### 29. India and Pakistan close 2026 with old rows, new accusations
-- **Fonti che ne parlano:** DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf)
+### 27. Pope seeks end to humanity's darkness
+- **Fonti che ne parlano:** France24
+- **Link:** [France24](https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness)
 
-### 30. Why Japan's LGBTQ+ campaigners see resistance as progress
-- **Fonti che ne parlano:** DW (Deutsche Welle)
-- **Link:** [DW (Deutsche Welle)](https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf)
+### 28. Gaza’s widows: Between motherhood, trauma and endless responsibilities
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss)
+
+### 29. Sudan says army clashing with RSF fighters who crossed border from Ethiopia
+- **Fonti che ne parlano:** Al Jazeera
+- **Link:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss)
+
+### 30. Il Papa: 'Bambini in Ucraina e Gaza ancora avvolti da buio e freddo'
+- **Fonti che ne parlano:** ANSA
+- **Link:** [ANSA](https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano-_58e2e95f-65c4-4d2a-962b-619938cca9a3.html)
